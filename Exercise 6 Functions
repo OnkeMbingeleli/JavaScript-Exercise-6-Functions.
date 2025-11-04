@@ -1,0 +1,14 @@
+function greet(name) {
+"Hello [name]!";
+    return "Hello, ${name}!";
+}
+
+function add(a, b) {
+    return a + b;
+}
+
+const greeting = greet("Onkie");
+const sumResult = add(40, 89);
+
+console.log(greeting); 
+console.log("The sum of 40 and 89 is:", sumResult); // Output: The sum of 40 and 89 is: 129
